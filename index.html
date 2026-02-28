@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard Gimnasio</title>
+    <style>
+        h1 {
+            text-align: center;
+            border-bottom: 1px solid black;
+            padding-bottom: 10px;
+        }
+        .tarjeta {
+            border: 1px solid black;
+            padding: 15px;
+            background-color: white;
+        }
+        .tarjeta.comprado {
+            background-color: #ccffcc;
+        }
+        .btn-comprar {
+            background-color: white;
+            border: 1px solid black;
+            padding: 5px 10px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 10px;
+        }
+        .btn-comprar:disabled {
+            background-color: #f0f0f0;
+            cursor: not-allowed;
+        }
+        .mensaje {
+            text-align: center;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Dashboard Gimnasio</h1>
+        
+        <div id="athletes-container"></div>
+        <div id="mensaje"></div>
+    </div>
+    
+    <script src="Gimnasio.js"></script>
+</body>
+</html>
